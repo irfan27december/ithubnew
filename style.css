@@ -280,6 +280,10 @@ nav a.active{
 
 .breadcrumb a:hover{ text-decoration: underline; }
 
+
+
+
+
 /* ==========================================================================
    Layout containers
    ========================================================================== */
@@ -1024,4 +1028,65 @@ footer i{ margin-right: 6px; }
   .page-header-band{ padding: 34px 18px; }
   .page-header-inner h2.section-heading{ font-size: 26px; }
   .hero h2.section-heading{ font-size: 27px; }
+}
+
+
+/* ==========================================================================
+   SERVICE CARD DESCRIPTIONS
+   ========================================================================== */
+
+.service-card p {
+    margin: 0;
+    color: var(--text-soft);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.service-card span {
+    margin-bottom: -6px;
+}
+
+.service-card:hover i {
+    transform: scale(1.05);
+}
+
+.service-card i {
+    transition: transform 0.2s var(--ease);
+}
+
+/* Service page links */
+.goals-list li a {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.goals-list li a:hover {
+    color: var(--signal);
+}
+
+.goals-list li a i {
+    margin-right: 0;
+}
+
+/* Microsoft icon */
+.fa-microsoft {
+    font-size: 1.05em;
+}
+
+/* Mobile service cards */
+@media (max-width: 620px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 24px 20px;
+    }
+
 }
